@@ -12,11 +12,15 @@ Each contact may contains multiple
 - homepages
 - categories
 
-Create a new instance of a ´VCardContact´, set all properties and add the contact
-to a vcard using ´VCard::addContact()´
+Create a new instance of a `VCardContact`, set all properties and add the contact
+to a vcard using `VCard::addContact()`
 
-Use ´VCard::getContact()´ to retrieve existing contact within vcard.
+Use `VCard::getContact()` to retrieve existing contact within vcard.
 
+
+**See Also:**
+- [\SKien\VCard\VCard::addContact()](Class-VCard#addcontact)
+- [\SKien\VCard\VCard::getContact()](Class-VCard#getcontact)
 
 
 
