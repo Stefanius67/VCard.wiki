@@ -5,8 +5,16 @@ Full name:     **\SKien\VCard\VCardAddress**
 
 **Class representing one address within a contact.**
 
+Create a new instance of a ´VCardAdress´, set its property and add the address
+to a contact using ´VCardContact::addAddress()´
+
+Use ´VCardContact::getAddress()´ to retrieve existing address within a given
+contact.
 
 
+**See Also:**
+- [\SKien\VCard\VCardContact::addAddress()](Class-VCardContact#addaddress)
+- [\SKien\VCard\VCardContact::getAddress()](Class-VCardContact#getaddress)
 
 
 
