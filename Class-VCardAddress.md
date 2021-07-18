@@ -5,11 +5,11 @@ Full name:     **\SKien\VCard\VCardAddress**
 
 **Class representing one address within a contact.**
 
-### Add an address to a contact for writing:
+#### Add an address to a contact for writing:
 Create a new instance of a `VCardAdress`, set its property and add the address
 to a contact using `VCardContact::addAddress()`
 
-### Retrieve an address from a read contact:
+#### Retrieve an address from a read contact:
 Use `VCardContact::getAddress()` to retrieve existing address within a given
 contact.
 

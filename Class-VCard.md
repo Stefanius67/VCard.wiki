@@ -9,6 +9,14 @@ A vcard file may contain multiple contacts.
 - Creation of vCard Files Version <b>3.0</b> (RFC 2426)
 - Import of vCard Files Version <b>2.1</b> and <b>3.0</b>
 
+#### Create a VCard for writing:
+Create an instance of `VCard`, add the desired `VCardContacts` to it and save
+it as file with the `write()` method.
+
+#### Retrieve contacts from an existing VCard file:
+Open the file with the `read()` method and retrieve the containing contacts with
+the `getContsct()` method.
+
 
 
 

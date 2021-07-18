@@ -12,11 +12,11 @@ Each contact may contains multiple
 - homepages
 - categories
 
-### Add a contact to a VCard for writing:
+#### Add a contact to a VCard for writing:
 Create a new instance of a `VCardContact`, set all properties and add the contact
 to a vcard using `VCard::addContact()`
 
-### Retrieve a contact from a read VCard:
+#### Retrieve a contact from a read VCard:
 Use `VCard::getContact()` to retrieve existing contact within vcard.
 
 
