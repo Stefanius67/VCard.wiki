@@ -6,15 +6,17 @@ Full name:     **\SKien\VCard\VCardContact**
 **Class representing all data to one contact.**
 
 Each contact may contains multiple
-- adresses.
+- adresses
 - communication numbers
 - e-mail addresses
 - homepages
 - categories
 
+### Add a contact to a VCard for writing:
 Create a new instance of a `VCardContact`, set all properties and add the contact
 to a vcard using `VCard::addContact()`
 
+### Retrieve a contact from a read VCard:
 Use `VCard::getContact()` to retrieve existing contact within vcard.
 
 
