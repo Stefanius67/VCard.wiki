@@ -15,7 +15,12 @@ it as file with the `write()` method.
 
 #### Retrieve contacts from an existing VCard file:
 Open the file with the `read()` method and retrieve the containing contacts with
-the `getContsct()` method.
+the `getContact()` method.
+
+You can either iterate over all contacts from `0 ... getContactCount()` (instead
+of getContactCount() the return value of `read()` can be used) or you can use
+`getContactList()` to call up a list of names of all contacts contained so you be
+able to access a specific contact.
 
 
 
@@ -51,6 +56,7 @@ the `getContsct()` method.
 | [addContact](#addcontact) |Add contact to vcard file.|
 | [getContact](#getcontact) |Get contact data.|
 | [getContactCount](#getcontactcount) |Number of contacts the vcard containing.|
+| [getContactList](#getcontactlist) |Get a named list of all contacts.|
 | [getEncoding](#getencoding) |Get the encoding currently set.|
 | [read](#read) |Read vcard - file.|
 | [setEncoding](#setencoding) |Set the encoding for the file.|
@@ -110,6 +116,24 @@ public VCard::getContactCount() : int
 
 
 **Return Type:** *int*
+
+
+
+[[go to top]](#vcard)
+
+---
+### getContactList
+Get a named list of all contacts.
+
+```php
+public VCard::getContactList() : array
+
+```
+The complete VCardContact object can be called up with the method
+`getContact ()` via the corresponding index.
+
+
+**Return Type:** *array*
 
 
 

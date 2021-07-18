@@ -472,7 +472,7 @@ Get full name.
 public VCardContact::getName() : string
 
 ```
-`$strLastName` followed by `$strFirstName` separeted by blank.
+`$strFirstName` followed by `$strLastName` separeted by blank.
 
 
 **Return Type:** *string*
@@ -768,7 +768,7 @@ Set the full name.
 public VCardContact::setName(string $strLastName, string $strFirstName) : void
 
 ```
-For companies  just leave `$strFirstName` blank!
+For companies just leave one of the params blank!
 
 **Parameters:**
 
