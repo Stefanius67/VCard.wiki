@@ -189,7 +189,7 @@ public static VCard::setEncoding(string $strEncoding) : void
 For export:
 - always use UTF-8 (default).
   only exception i found so far is MS-Outlook - it comes in trouble with german
-  umlauts, so use 'Windwos-1252' instead.
+  umlauts, so use 'Windows-1252' instead.
   please send note to s.kientzler@online.de if you found any further exceptions...
 
 For import:
