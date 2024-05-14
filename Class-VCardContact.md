@@ -3,7 +3,7 @@ Full name:     **\SKien\VCard\VCardContact**
 
 ---
 
-**Class representing all data to one contact.**
+### Class representing all data to one contact.
 
 Each contact may contains multiple
 - addresses
@@ -57,7 +57,7 @@ Use `VCard::getContact()` to retrieve existing contact within vcard.
 | [getEMail](#getemail) |Get EMail addres at given index.|
 | [getEMailCount](#getemailcount) |Number of email addresses contained.|
 | [getFirstName](#getfirstname) |Get firstname.|
-| [getGender](#getgender) |Get gender (Microsoft only).|
+| [getGender](#getgender) |Get gender.|
 | [getHomepage](#gethomepage) |Get homepage for given index.|
 | [getHomepageCount](#gethomepagecount) |Number of homepages contained.|
 | [getLastName](#getlastname) |Get lastname.|
@@ -94,6 +94,7 @@ Use `VCard::getContact()` to retrieve existing contact within vcard.
 ### addAddress
 Add address.
 
+
 ```php
 public VCardContact::addAddress(\SKien\VCard\VCardAddress $oAddress, bool $bPreferred) : void
 
@@ -104,8 +105,8 @@ Only one address should be marked as preferred.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oAddress` | **\SKien\VCard\VCardAddress** |  |
-| `bPreferred` | **bool** | mark address as preferred. |
+| `oAddress` | **\SKien\VCard\VCardAddress**  |  |
+| `bPreferred` | **bool**  | mark address as preferred. |
 
 
 [[go to top]](#vcardcontact)
@@ -113,6 +114,7 @@ Only one address should be marked as preferred.
 ---
 ### addCategory
 Add a category.
+
 
 ```php
 public VCardContact::addCategory(string $strCategory) : void
@@ -124,7 +126,7 @@ public VCardContact::addCategory(string $strCategory) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strCategory` | **string** |  |
+| `strCategory` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -132,6 +134,7 @@ public VCardContact::addCategory(string $strCategory) : void
 ---
 ### addEMail
 Add mail address.
+
 
 ```php
 public VCardContact::addEMail(string $strEMail, bool $bPreferred) : void
@@ -143,8 +146,8 @@ public VCardContact::addEMail(string $strEMail, bool $bPreferred) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strEMail` | **string** | valid e-mail address |
-| `bPreferred` | **bool** | mark e-mail as preferred |
+| `strEMail` | **string**  | valid e-mail address |
+| `bPreferred` | **bool**  | mark e-mail as preferred |
 
 
 **See Also:**
@@ -156,6 +159,7 @@ public VCardContact::addEMail(string $strEMail, bool $bPreferred) : void
 ### addHomepage
 Add homepage
 
+
 ```php
 public VCardContact::addHomepage(string $strHomepage) : void
 
@@ -166,7 +170,7 @@ public VCardContact::addHomepage(string $strHomepage) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strHomepage` | **string** |  |
+| `strHomepage` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -175,8 +179,9 @@ public VCardContact::addHomepage(string $strHomepage) : void
 ### addPhone
 Add phone number.
 
+
 ```php
-public VCardContact::addPhone(string $strPhone, string|array $type, bool $bPreferred) : void
+public VCardContact::addPhone(string $strPhone, string|string[] $type, bool $bPreferred) : void
 
 ```
 Use to set a communication number (phone, mobile, FAX, ...). <br/>
@@ -188,9 +193,9 @@ Multiple numbers of the same type can be set within one contact.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPhone` | **string** | the number (SHOULD conform to the semantics of E.164 / X.121) |
-| `type` | **string &#124; array** | one single type or an array of multiple types |
-| `bPreferred` | **bool** | mark number as preferred |
+| `strPhone` | **string**  | the number (SHOULD conform to the semantics of E.164 / X.121) |
+| `type` | **string &#124; string[]**  | one single type or an array of multiple types |
+| `bPreferred` | **bool**  | mark number as preferred |
 
 
 **See Also:**
@@ -204,6 +209,7 @@ Multiple numbers of the same type can be set within one contact.
 ---
 ### getAddress
 Get address.
+
 
 ```php
 public VCardContact::getAddress(int|string $i) : \SKien\VCard\VCardAddress|null
@@ -221,7 +227,7 @@ For Type requests (=> $i non numeric value): <ul>
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `i` | **int &#124; string** | reference to address (int => index, string => type) |
+| `i` | **int &#124; string**  | reference to address (int => index, string => type) |
 
 **Return Type:** *\SKien\VCard\VCardAddress|null*
 
@@ -232,6 +238,7 @@ valid address object or null, if not found
 ---
 ### getAddressCount
 Number of addresses the contact contains.
+
 
 ```php
 public VCardContact::getAddressCount() : int
@@ -250,6 +257,7 @@ public VCardContact::getAddressCount() : int
 ### getCategories
 Return Categories separated by comma.
 
+
 ```php
 public VCardContact::getCategories() : string
 
@@ -266,6 +274,7 @@ public VCardContact::getCategories() : string
 ---
 ### getCategoriesCount
 Number of categories contained.
+
 
 ```php
 public VCardContact::getCategoriesCount() : int
@@ -284,6 +293,7 @@ public VCardContact::getCategoriesCount() : int
 ### getCategory
 Get category for given index.
 
+
 ```php
 public VCardContact::getCategory(int $i) : string
 
@@ -294,7 +304,7 @@ public VCardContact::getCategory(int $i) : string
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `i` | **int** | index (`0 <= $i < self::getCategoriesCount()`) |
+| `i` | **int**  | index (`0 <= $i < self::getCategoriesCount()`) |
 
 **Return Type:** *string*
 
@@ -305,6 +315,7 @@ public VCardContact::getCategory(int $i) : string
 ---
 ### getDateOfBirth
 Get date of birth.
+
 
 ```php
 public VCardContact::getDateOfBirth(int $iType = self::DT_STRING, string $strFormat = 'Y-m-d') : string|int|\DateTime
@@ -324,8 +335,8 @@ if the property is not set in the contact method returns: <ul>
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iType` | **int** | self::DT_STRING (default), self::DT_UNIX_TIMESTAMP or self::DT_OBJECT |
-| `strFormat` | **string** | Date format compliant to DateTime::format() (default 'Y-m-d') |
+| `iType` | **int**  | self::DT_STRING (default), self::DT_UNIX_TIMESTAMP or self::DT_OBJECT |
+| `strFormat` | **string**  | Date format compliant to DateTime::format() (default 'Y-m-d') |
 
 **Return Type:** *string|int|\DateTime*
 
@@ -341,6 +352,7 @@ if the property is not set in the contact method returns: <ul>
 ### getEMail
 Get EMail addres at given index.
 
+
 ```php
 public VCardContact::getEMail(int $i) : string
 
@@ -351,7 +363,7 @@ public VCardContact::getEMail(int $i) : string
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `i` | **int** | index (`0 <= $i < self::getEMailCount()`) |
+| `i` | **int**  | index (`0 <= $i < self::getEMailCount()`) |
 
 **Return Type:** *string*
 
@@ -362,6 +374,7 @@ public VCardContact::getEMail(int $i) : string
 ---
 ### getEMailCount
 Number of email addresses contained.
+
 
 ```php
 public VCardContact::getEMailCount() : int
@@ -380,6 +393,7 @@ public VCardContact::getEMailCount() : int
 ### getFirstName
 Get firstname.
 
+
 ```php
 public VCardContact::getFirstName() : string
 
@@ -395,24 +409,30 @@ public VCardContact::getFirstName() : string
 
 ---
 ### getGender
-Get gender (Microsoft only).
+Get gender.
+
 
 ```php
-public VCardContact::getGender() : int
+public VCardContact::getGender() : string
 
 ```
+M: "male"
+F: "female"
+O: "other"
+N: "none or not applicable"
+U: "unknown"
 
 
+**Return Type:** *string*
 
-**Return Type:** *int*
 
-0: not set, 1: female, 2: male
 
 [[go to top]](#vcardcontact)
 
 ---
 ### getHomepage
 Get homepage for given index.
+
 
 ```php
 public VCardContact::getHomepage(int $i = -1) : string
@@ -424,7 +444,7 @@ public VCardContact::getHomepage(int $i = -1) : string
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `i` | **int** | index (`0 <= $i < self::getHomepageCount()`) |
+| `i` | **int**  | index (`0 <= $i < self::getHomepageCount()`) |
 
 **Return Type:** *string*
 
@@ -435,6 +455,7 @@ public VCardContact::getHomepage(int $i = -1) : string
 ---
 ### getHomepageCount
 Number of homepages contained.
+
 
 ```php
 public VCardContact::getHomepageCount() : int
@@ -453,6 +474,7 @@ public VCardContact::getHomepageCount() : int
 ### getLastName
 Get lastname.
 
+
 ```php
 public VCardContact::getLastName() : string
 
@@ -469,6 +491,7 @@ public VCardContact::getLastName() : string
 ---
 ### getName
 Get full name.
+
 
 ```php
 public VCardContact::getName() : string
@@ -487,6 +510,7 @@ public VCardContact::getName() : string
 ### getNickName
 Get nickname.
 
+
 ```php
 public VCardContact::getNickName() : string
 
@@ -503,6 +527,7 @@ public VCardContact::getNickName() : string
 ---
 ### getNote
 Get annotation.
+
 
 ```php
 public VCardContact::getNote() : string
@@ -521,6 +546,7 @@ public VCardContact::getNote() : string
 ### getOrganisation
 Get name of the organisation.
 
+
 ```php
 public VCardContact::getOrganisation() : string
 
@@ -538,8 +564,9 @@ public VCardContact::getOrganisation() : string
 ### getPhone
 Get phone number.
 
+
 ```php
-public VCardContact::getPhone(mixed $i) : array
+public VCardContact::getPhone(int|string $i) : array<string,string>|null
 
 ```
 Requested number can be referenced by index or type. <br/>
@@ -552,17 +579,18 @@ For type requests (=> $i non numeric value): <ul>
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `i` | **mixed** | reference to address (int => index, string => type) |
+| `i` | **int &#124; string**  | reference to address (int => index, string => type) |
 
-**Return Type:** *array*
+**Return Type:** *array&lt;string,string&gt;|null*
 
-or null
+
 
 [[go to top]](#vcardcontact)
 
 ---
 ### getPhoneCount
 Count of phone numbers.
+
 
 ```php
 public VCardContact::getPhoneCount() : int
@@ -581,6 +609,7 @@ public VCardContact::getPhoneCount() : int
 ### getPortraitBlob
 Get the image as base64 encoded string.
 
+
 ```php
 public VCardContact::getPortraitBlob() : string
 
@@ -597,6 +626,7 @@ base64 encoded image
 ---
 ### getPosition
 Get position, job title or function within the organisation.
+
 
 ```php
 public VCardContact::getPosition() : string
@@ -615,6 +645,7 @@ public VCardContact::getPosition() : string
 ### getPrefix
 Get (honorific) name prefix.
 
+
 ```php
 public VCardContact::getPrefix() : string
 
@@ -631,6 +662,7 @@ i.E. 'Dr.', 'Prof.', ...
 ---
 ### getRole
 Get role, occupation or business category within the organisation.
+
 
 ```php
 public VCardContact::getRole() : string
@@ -649,6 +681,7 @@ public VCardContact::getRole() : string
 ### getSection
 Get section or organizational unit within the organisation.
 
+
 ```php
 public VCardContact::getSection() : string
 
@@ -665,6 +698,7 @@ public VCardContact::getSection() : string
 ---
 ### getSuffix
 Get (honorific) name suffix.
+
 
 ```php
 public VCardContact::getSuffix() : string
@@ -683,6 +717,7 @@ i.E. 'Jr.', 'M.D.', ...
 ### savePortrait
 Save portrait as file.
 
+
 ```php
 public VCardContact::savePortrait(string $strFilename) : void
 
@@ -695,7 +730,7 @@ type of the imported image will be used.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFilename` | **string** |  |
+| `strFilename` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -704,17 +739,18 @@ type of the imported image will be used.
 ### setDateOfBirth
 Set date of birth.
 
+
 ```php
-public VCardContact::setDateOfBirth(mixed $DateOfBirth) : void
+public VCardContact::setDateOfBirth(string|int|\DateTime $DateOfBirth) : void
 
 ```
-
+Accepts string (format YYYY-MM-DD), int (unixtimestamp) or DateTime - object
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `DateOfBirth` | **mixed** | may be string (format YYYY-MM-DD), int (unixtimestamp) or DateTime - object |
+| `DateOfBirth` | **string &#124; int &#124; \DateTime**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -723,22 +759,31 @@ public VCardContact::setDateOfBirth(mixed $DateOfBirth) : void
 ### setGender
 Set the gender.
 
+
 ```php
 public VCardContact::setGender(string $strGender) : void
 
 ```
-<b>Note: this is a MS-extension! </b><ul>
-<li> windows contacts: export/import. </li>
-<li> outlook: import only. </li></ul><br/>
-Only the first char of the `$strGender` param (converted to lowercase) is taken into account! <ul>
-<li> male: 'm', '2' </li>
-<li> female: 'f', 'w', '1' </li></ul>
+There are different posibilities:
+X-WAB-GENDER     MS-extension    '1':Female, '2':Male, '9':Unknown
+X-GENDER         Extension       'Female', 'Male'
+
+GENDER           vCard v4.0      A single letter
+     - M: "male"
+     - F: "female"
+     - O: "other"
+     - N: "none or not applicable"
+     - U: "unknown".
+
+So we accept everything of this know variants and convert it
+to the v4.0 single letter
+when we build the data.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strGender` | **string** |  |
+| `strGender` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -746,6 +791,7 @@ Only the first char of the `$strGender` param (converted to lowercase) is taken 
 ---
 ### setHomepage
 Set homepage
+
 
 ```php
 public VCardContact::setHomepage(string $strHomepage) : void
@@ -757,7 +803,7 @@ public VCardContact::setHomepage(string $strHomepage) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strHomepage` | **string** |  |
+| `strHomepage` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -765,6 +811,7 @@ public VCardContact::setHomepage(string $strHomepage) : void
 ---
 ### setName
 Set the full name.
+
 
 ```php
 public VCardContact::setName(string $strLastName, string $strFirstName) : void
@@ -776,8 +823,8 @@ For companies just leave one of the params blank!
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLastName` | **string** |  |
-| `strFirstName` | **string** |  |
+| `strLastName` | **string**  |  |
+| `strFirstName` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -785,6 +832,7 @@ For companies just leave one of the params blank!
 ---
 ### setNickName
 Set nickname.
+
 
 ```php
 public VCardContact::setNickName(string $strNickName) : void
@@ -796,7 +844,7 @@ public VCardContact::setNickName(string $strNickName) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strNickName` | **string** |  |
+| `strNickName` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -804,6 +852,7 @@ public VCardContact::setNickName(string $strNickName) : void
 ---
 ### setNote
 Set annotation.
+
 
 ```php
 public VCardContact::setNote(string $strNote) : void
@@ -815,7 +864,7 @@ public VCardContact::setNote(string $strNote) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strNote` | **string** |  |
+| `strNote` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -823,6 +872,7 @@ public VCardContact::setNote(string $strNote) : void
 ---
 ### setOrganisation
 Set name of the organisation.
+
 
 ```php
 public VCardContact::setOrganisation(string $strOrganisation) : void
@@ -834,7 +884,7 @@ public VCardContact::setOrganisation(string $strOrganisation) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strOrganisation` | **string** |  |
+| `strOrganisation` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -842,6 +892,7 @@ public VCardContact::setOrganisation(string $strOrganisation) : void
 ---
 ### setPortraitBlob
 Set portrait from base64 encoded image data.
+
 
 ```php
 public VCardContact::setPortraitBlob(string $blobPortrait) : void
@@ -853,7 +904,7 @@ public VCardContact::setPortraitBlob(string $blobPortrait) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `blobPortrait` | **string** | base64 encoded image |
+| `blobPortrait` | **string**  | base64 encoded image |
 
 
 [[go to top]](#vcardcontact)
@@ -861,6 +912,7 @@ public VCardContact::setPortraitBlob(string $blobPortrait) : void
 ---
 ### setPortraitFile
 Set portrait from image file.
+
 
 ```php
 public VCardContact::setPortraitFile(string $strFilename) : void
@@ -875,7 +927,7 @@ Supported types are JPG, PNG, GIF and BMP. <br/>
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFilename` | **string** |  |
+| `strFilename` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -883,6 +935,7 @@ Supported types are JPG, PNG, GIF and BMP. <br/>
 ---
 ### setPosition
 Set position, job title or function within the organisation.
+
 
 ```php
 public VCardContact::setPosition(string $strPosition) : void
@@ -894,7 +947,7 @@ public VCardContact::setPosition(string $strPosition) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPosition` | **string** |  |
+| `strPosition` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -902,6 +955,7 @@ public VCardContact::setPosition(string $strPosition) : void
 ---
 ### setPrefix
 Set (honorific) name prefix.
+
 
 ```php
 public VCardContact::setPrefix(string $strPrefix) : void
@@ -913,7 +967,7 @@ i.E. 'Dr.', 'Prof.', ...
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPrefix` | **string** |  |
+| `strPrefix` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -921,6 +975,7 @@ i.E. 'Dr.', 'Prof.', ...
 ---
 ### setRole
 Set role, occupation or business category within the organisation.
+
 
 ```php
 public VCardContact::setRole(string $strRole) : void
@@ -932,7 +987,7 @@ public VCardContact::setRole(string $strRole) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strRole` | **string** |  |
+| `strRole` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -940,6 +995,7 @@ public VCardContact::setRole(string $strRole) : void
 ---
 ### setSection
 Set section or organizational unit within the organisation.
+
 
 ```php
 public VCardContact::setSection(string $strSection) : void
@@ -951,7 +1007,7 @@ public VCardContact::setSection(string $strSection) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSection` | **string** |  |
+| `strSection` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)
@@ -959,6 +1015,7 @@ public VCardContact::setSection(string $strSection) : void
 ---
 ### setSuffix
 Set (honorific) name suffix.
+
 
 ```php
 public VCardContact::setSuffix(string $strSuffix) : void
@@ -970,7 +1027,7 @@ i.E. 'Jr.', 'M.D.', ...
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#vcardcontact)

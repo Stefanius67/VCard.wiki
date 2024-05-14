@@ -3,7 +3,7 @@ Full name:     **\SKien\VCard\VCardAddress**
 
 ---
 
-**Class representing one address within a contact.**
+### Class representing one address within a contact.
 
 #### Add an address to a contact for writing:
 Create a new instance of a `VCardAdress`, set its property and add the address
@@ -27,16 +27,20 @@ contact.
 |:---  |:---         |
 | [getCity](#getcity) |Get city.|
 | [getCountry](#getcountry) |Get country.|
+| [getExtAddress](#getextaddress) |Get extended address (e.g. apartment or suite number).|
+| [getPOBox](#getpobox) |Get post office box.|
 | [getPostcode](#getpostcode) |Get postcode.|
 | [getRegion](#getregion) |Get region.|
 | [getStr](#getstr) |Get street.|
 | [getType](#gettype) |Get type.|
 | [isPreferred](#ispreferred) |Get preferred state.|
 | [setCity](#setcity) |Set city.|
-| [setCountry](#setcountry) |Set country|
+| [setCountry](#setcountry) |Set country.|
+| [setExtAddress](#setextaddress) |Set extended address (e.g. apartment or suite number).|
+| [setPOBox](#setpobox) |Set post office box.|
 | [setPostcode](#setpostcode) |Set Postcode|
 | [setPreferred](#setpreferred) |Set this address as preferred.|
-| [setRegion](#setregion) |Set region|
+| [setRegion](#setregion) |Set region.|
 | [setStr](#setstr) |Set street.|
 | [setType](#settype) |Set type.|
 
@@ -44,6 +48,7 @@ contact.
 
 ### getCity
 Get city.
+
 
 ```php
 public VCardAddress::getCity() : string
@@ -62,6 +67,7 @@ $strCity
 ### getCountry
 Get country.
 
+
 ```php
 public VCardAddress::getCountry() : string
 
@@ -76,8 +82,45 @@ $strCountry
 [[go to top]](#vcardaddress)
 
 ---
+### getExtAddress
+Get extended address (e.g. apartment or suite number).
+
+
+```php
+public VCardAddress::getExtAddress() : string
+
+```
+
+
+
+**Return Type:** *string*
+
+$strRegion
+
+[[go to top]](#vcardaddress)
+
+---
+### getPOBox
+Get post office box.
+
+
+```php
+public VCardAddress::getPOBox() : string
+
+```
+
+
+
+**Return Type:** *string*
+
+$strPOBox
+
+[[go to top]](#vcardaddress)
+
+---
 ### getPostcode
 Get postcode.
+
 
 ```php
 public VCardAddress::getPostcode() : string
@@ -96,6 +139,7 @@ $strPostcode
 ### getRegion
 Get region.
 
+
 ```php
 public VCardAddress::getRegion() : string
 
@@ -112,6 +156,7 @@ $strRegion
 ---
 ### getStr
 Get street.
+
 
 ```php
 public VCardAddress::getStr() : string
@@ -130,6 +175,7 @@ $strStr
 ### getType
 Get type.
 
+
 ```php
 public VCardAddress::getType() : string
 
@@ -146,6 +192,7 @@ $strType can b comma separated list of multiple types.
 ---
 ### isPreferred
 Get preferred state.
+
 
 ```php
 public VCardAddress::isPreferred() : bool
@@ -164,6 +211,7 @@ $bPreferred
 ### setCity
 Set city.
 
+
 ```php
 public VCardAddress::setCity(string $strCity) : void
 
@@ -174,14 +222,15 @@ public VCardAddress::setCity(string $strCity) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strCity` | **string** |  |
+| `strCity` | **string**  |  |
 
 
 [[go to top]](#vcardaddress)
 
 ---
 ### setCountry
-Set country
+Set country.
+
 
 ```php
 public VCardAddress::setCountry(string $strCountry) : void
@@ -193,7 +242,47 @@ public VCardAddress::setCountry(string $strCountry) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strCountry` | **string** |  |
+| `strCountry` | **string**  |  |
+
+
+[[go to top]](#vcardaddress)
+
+---
+### setExtAddress
+Set extended address (e.g. apartment or suite number).
+
+
+```php
+public VCardAddress::setExtAddress(string $strExtAddress) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strExtAddress` | **string**  |  |
+
+
+[[go to top]](#vcardaddress)
+
+---
+### setPOBox
+Set post office box.
+
+
+```php
+public VCardAddress::setPOBox(string $strPOBox) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strPOBox` | **string**  |  |
 
 
 [[go to top]](#vcardaddress)
@@ -201,6 +290,7 @@ public VCardAddress::setCountry(string $strCountry) : void
 ---
 ### setPostcode
 Set Postcode
+
 
 ```php
 public VCardAddress::setPostcode(string $strPostcode) : void
@@ -212,7 +302,7 @@ public VCardAddress::setPostcode(string $strPostcode) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPostcode` | **string** |  |
+| `strPostcode` | **string**  |  |
 
 
 [[go to top]](#vcardaddress)
@@ -220,6 +310,7 @@ public VCardAddress::setPostcode(string $strPostcode) : void
 ---
 ### setPreferred
 Set this address as preferred.
+
 
 ```php
 public VCardAddress::setPreferred(bool $bPreferred) : void
@@ -231,14 +322,15 @@ public VCardAddress::setPreferred(bool $bPreferred) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bPreferred` | **bool** |  |
+| `bPreferred` | **bool**  |  |
 
 
 [[go to top]](#vcardaddress)
 
 ---
 ### setRegion
-Set region
+Set region.
+
 
 ```php
 public VCardAddress::setRegion(string $strRegion) : void
@@ -250,7 +342,7 @@ public VCardAddress::setRegion(string $strRegion) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strRegion` | **string** |  |
+| `strRegion` | **string**  |  |
 
 
 [[go to top]](#vcardaddress)
@@ -258,6 +350,7 @@ public VCardAddress::setRegion(string $strRegion) : void
 ---
 ### setStr
 Set street.
+
 
 ```php
 public VCardAddress::setStr(string $strStr) : void
@@ -269,7 +362,7 @@ public VCardAddress::setStr(string $strStr) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStr` | **string** |  |
+| `strStr` | **string**  |  |
 
 
 [[go to top]](#vcardaddress)
@@ -278,8 +371,9 @@ public VCardAddress::setStr(string $strStr) : void
 ### setType
 Set type.
 
+
 ```php
-public VCardAddress::setType(string|array $type) : void
+public VCardAddress::setType(string|string[] $type) : void
 
 ```
 Any combination of the predefined types VCard::PREF, VCard::WORK, VCard::HOME
@@ -289,7 +383,7 @@ VCard::POSTAL, VCard::PARCEL, VCard::INTER or VCard::DOMESTIC can be set.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `type` | **string &#124; array** | one single type or an array of multiple types |
+| `type` | **string &#124; string[]**  | one single type or an array of multiple types |
 
 
 [[go to top]](#vcardaddress)

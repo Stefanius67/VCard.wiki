@@ -3,7 +3,7 @@ Full name:     **\SKien\VCard\VCard**
 
 ---
 
-**Base class to create or read vcard (.vcf) file.**
+### Base class to create or read vcard (.vcf) file.
 
 A vcard file may contain multiple contacts.
 - Creation of vCard Files Version <b>3.0</b> (RFC 2426)
@@ -67,6 +67,7 @@ able to access a specific contact.
 ### addContact
 Add contact to vcard file.
 
+
 ```php
 public VCard::addContact(\SKien\VCard\VCardContact $oContact) : void
 
@@ -77,7 +78,7 @@ public VCard::addContact(\SKien\VCard\VCardContact $oContact) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oContact` | **\SKien\VCard\VCardContact** |  |
+| `oContact` | **\SKien\VCard\VCardContact**  |  |
 
 
 [[go to top]](#vcard)
@@ -85,6 +86,7 @@ public VCard::addContact(\SKien\VCard\VCardContact $oContact) : void
 ---
 ### getContact
 Get contact data.
+
 
 ```php
 public VCard::getContact(int $i) : \SKien\VCard\VCardContact|null
@@ -96,7 +98,7 @@ public VCard::getContact(int $i) : \SKien\VCard\VCardContact|null
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `i` | **int** | index of the requested contact (`0 <= $i < getContactCount`) |
+| `i` | **int**  | index of the requested contact (`0 <= $i < getContactCount`) |
 
 **Return Type:** *\SKien\VCard\VCardContact|null*
 
@@ -107,6 +109,7 @@ null, if index is out of the contact count
 ---
 ### getContactCount
 Number of contacts the vcard containing.
+
 
 ```php
 public VCard::getContactCount() : int
@@ -125,15 +128,16 @@ public VCard::getContactCount() : int
 ### getContactList
 Get a named list of all contacts.
 
+
 ```php
-public VCard::getContactList() : array
+public VCard::getContactList() : string[]
 
 ```
 The complete VCardContact object can be called up with the method
 `getContact ()` via the corresponding index.
 
 
-**Return Type:** *array*
+**Return Type:** *string[]*
 
 
 
@@ -142,6 +146,7 @@ The complete VCardContact object can be called up with the method
 ---
 ### getEncoding
 Get the encoding currently set.
+
 
 ```php
 public static VCard::getEncoding() : string
@@ -160,6 +165,7 @@ public static VCard::getEncoding() : string
 ### read
 Read vcard - file.
 
+
 ```php
 public VCard::read(string $strFilename) : int
 
@@ -170,7 +176,7 @@ public VCard::read(string $strFilename) : int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFilename` | **string** |  |
+| `strFilename` | **string**  |  |
 
 **Return Type:** *int*
 
@@ -181,6 +187,7 @@ count of contacts imported
 ---
 ### setEncoding
 Set the encoding for the file.
+
 
 ```php
 public static VCard::setEncoding(string $strEncoding) : void
@@ -199,7 +206,7 @@ For import:
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strEncoding` | **string** |  |
+| `strEncoding` | **string**  |  |
 
 
 [[go to top]](#vcard)
@@ -207,6 +214,7 @@ For import:
 ---
 ### write
 Write vcard to file.
+
 
 ```php
 public VCard::write(string $strFilename, bool $bTest = false) : void
@@ -218,8 +226,8 @@ public VCard::write(string $strFilename, bool $bTest = false) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFilename` | **string** |  |
-| `bTest` | **bool** | output to browser for internal testing... |
+| `strFilename` | **string**  |  |
+| `bTest` | **bool**  | output to browser for internal testing... |
 
 
 [[go to top]](#vcard)
